@@ -6,8 +6,8 @@ text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
 @keyframes wave { 8% { fill: #7EE787; } 18% { fill: #2EA043; } }
 @media (prefers-reduced-motion: reduce) { .n { animation: none !important; } }
 </style>
-<rect width="1200" height="173" rx="16" fill="#0D1117"/>
-<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#21262D"/></pattern></defs>
+<rect width="1200" height="173" rx="16" fill="#8B949E" fill-opacity=".08"/>
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8B949E" fill-opacity=".22"/></pattern></defs>
 <rect x="12" y="12" width="1176" height="149" fill="url(#dots)"/>
 <rect class="n" x="56" y="48" width="9" height="9" rx="2" style="animation-delay:0.000s,2.00s"/>
 <rect class="n" x="67" y="48" width="9" height="9" rx="2" style="animation-delay:0.025s,2.04s"/>

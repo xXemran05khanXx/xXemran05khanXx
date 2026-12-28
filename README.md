@@ -1,6 +1,9 @@
 <div align="center">
 
-<img width="100%" src="assets/hero.svg" alt="Imran Khan, full-stack AI engineer: I turn manual work into AI agents, automation and full-stack apps" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+  <img width="100%" src="assets/hero.svg" alt="Imran Khan, full-stack AI engineer: I turn manual work into AI agents, automation and full-stack apps" />
+</picture>
 
 <a href="#how-i-work"><img width="104" src="assets/nav/how-i-work.svg" alt="How I work" /></a>
 &nbsp;
@@ -24,7 +27,10 @@ I build **agents, automation scripts and the web apps around them**. The goal is
 <a name="how-i-work"></a>
 <h3><a href="#how-i-work"><img width="100%" src="assets/headings/how-i-work.svg" alt="How I work" /></a></h3>
 
-<img width="100%" src="assets/how-i-work.svg" alt="How I work: understand the manual work, script the fixed steps, add agents where judgment is needed, keep a person in control, ship and measure" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/how-i-work-light.svg" />
+  <img width="100%" src="assets/how-i-work.svg" alt="How I work: understand the manual work, script the fixed steps, add agents where judgment is needed, keep a person in control, ship and measure" />
+</picture>
 
 <br />
 
@@ -76,7 +82,10 @@ I build **agents, automation scripts and the web apps around them**. The goal is
 <a name="activity"></a>
 <h3><a href="#activity"><img width="100%" src="assets/headings/activity.svg" alt="Activity" /></a></h3>
 
-<img width="100%" src="assets/activity.svg" alt="GitHub activity over the last 12 months: contributions, active days, streaks and a monthly chart" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg" />
+  <img width="100%" src="assets/activity.svg" alt="GitHub activity over the last 12 months: contributions, active days, streaks and a monthly chart" />
+</picture>
 
 <br />
 

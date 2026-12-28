@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Last 12 months: 92 contributions, 30 active days, longest streak 12 days">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Last 12 months: 93 contributions, 30 active days, longest streak 12 days">
 <style>
 text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
 .bar { transform-origin: 0 372px; animation: grow .7s cubic-bezier(.2,.8,.2,1) both; }
 @keyframes grow { from { transform: scaleY(0); } }
 @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
 </style>
-<rect x=".5" y=".5" width="1199" height="419" rx="16" fill="#0D1117" stroke="#30363D"/>
-<rect x="32" y="32" width="272" height="112" rx="12" fill="#161B22" stroke="#30363D"/>
-<text x="56" y="92" font-size="46" font-weight="700" fill="#F0F6FC" text-anchor="start">92</text>
+<rect width="1200" height="420" rx="16" fill="#8B949E" fill-opacity=".08"/>
+<rect x="32" y="32" width="272" height="112" rx="12" fill="#8B949E" fill-opacity=".08" stroke="#8B949E" stroke-opacity=".2"/>
+<text x="56" y="92" font-size="46" font-weight="700" fill="#F0F6FC" text-anchor="start">93</text>
 <text x="56" y="123" font-size="18" font-weight="400" fill="#8B949E" text-anchor="start">Contributions</text>
-<rect x="320" y="32" width="272" height="112" rx="12" fill="#161B22" stroke="#30363D"/>
+<rect x="320" y="32" width="272" height="112" rx="12" fill="#8B949E" fill-opacity=".08" stroke="#8B949E" stroke-opacity=".2"/>
 <text x="344" y="92" font-size="46" font-weight="700" fill="#F0F6FC" text-anchor="start">30</text>
 <text x="344" y="123" font-size="18" font-weight="400" fill="#8B949E" text-anchor="start">Active days</text>
-<rect x="608" y="32" width="272" height="112" rx="12" fill="#161B22" stroke="#30363D"/>
+<rect x="608" y="32" width="272" height="112" rx="12" fill="#8B949E" fill-opacity=".08" stroke="#8B949E" stroke-opacity=".2"/>
 <text x="632" y="92" font-size="46" font-weight="700" fill="#F0F6FC" text-anchor="start">2</text>
 <text x="632" y="123" font-size="18" font-weight="400" fill="#8B949E" text-anchor="start">Current streak, days</text>
-<rect x="896" y="32" width="272" height="112" rx="12" fill="#161B22" stroke="#30363D"/>
+<rect x="896" y="32" width="272" height="112" rx="12" fill="#8B949E" fill-opacity=".08" stroke="#8B949E" stroke-opacity=".2"/>
 <text x="920" y="92" font-size="46" font-weight="700" fill="#F0F6FC" text-anchor="start">12</text>
 <text x="920" y="123" font-size="18" font-weight="400" fill="#8B949E" text-anchor="start">Longest streak, days</text>
 <text x="32" y="192" font-size="18" font-weight="600" fill="#F0F6FC" text-anchor="start">Contributions per month, last 12 months</text>
-<path d="M80 372.0H1168" stroke="#30363D"/>
+<path d="M80 372.0H1168" stroke="#8B949E" stroke-opacity="0.4"/>
 <text x="68" y="377.0" font-size="15" font-weight="400" fill="#8B949E" text-anchor="end">0</text>
-<path d="M80 303.0H1168" stroke="#21262D"/>
+<path d="M80 303.0H1168" stroke="#8B949E" stroke-opacity="0.18"/>
 <text x="68" y="308.0" font-size="15" font-weight="400" fill="#8B949E" text-anchor="end">32</text>
-<path d="M80 234.0H1168" stroke="#21262D"/>
+<path d="M80 234.0H1168" stroke="#8B949E" stroke-opacity="0.18"/>
 <text x="68" y="239.0" font-size="15" font-weight="400" fill="#8B949E" text-anchor="end">64</text>
 <text x="133.0" y="398" font-size="16" font-weight="400" fill="#8B949E" text-anchor="middle">Jan</text>
 <path class="bar" style="animation-delay:0.05s" fill="#2EA043" d="M207.0 372v-26.2q0 -4 4 -4h24q4 0 4 4V372z"/>
@@ -40,7 +40,7 @@ text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
 <text x="943.0" y="398" font-size="16" font-weight="400" fill="#8B949E" text-anchor="middle">Oct</text>
 <path class="bar" style="animation-delay:0.50s" fill="#2EA043" d="M1017.0 372v-17.6q0 -4 4 -4h24q4 0 4 4V372z"/>
 <text x="1033.0" y="398" font-size="16" font-weight="400" fill="#8B949E" text-anchor="middle">Nov</text>
-<path class="bar" style="animation-delay:0.55s" fill="#56D364" d="M1107.0 372v-131.8q0 -4 4 -4h24q4 0 4 4V372z"/>
-<text x="1123.0" y="227.2" font-size="16" font-weight="600" fill="#F0F6FC" text-anchor="middle">63</text>
+<path class="bar" style="animation-delay:0.55s" fill="#56D364" d="M1107.0 372v-134.0q0 -4 4 -4h24q4 0 4 4V372z"/>
+<text x="1123.0" y="225.0" font-size="16" font-weight="600" fill="#F0F6FC" text-anchor="middle">64</text>
 <text x="1123.0" y="398" font-size="16" font-weight="400" fill="#F0F6FC" text-anchor="middle">Dec</text>
 </svg>
