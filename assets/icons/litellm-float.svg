@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 320" width="48" height="60">
+<style>.f { animation: up 3.6s ease-in-out infinite; } .g { animation: dim 3.6s ease-in-out infinite; transform-origin: 128px 300px; }
+@keyframes up { 15% { transform: translateY(-28px); } 30%, 100% { transform: translateY(0); } }
+@keyframes dim { 0%, 30%, 100% { opacity: .45; transform: scaleX(.7); } 15% { opacity: 1; transform: scaleX(1.25); } }
+@media (prefers-reduced-motion: reduce) { .f, .g { animation: none; } }</style>
+<g transform="translate(0 32)"><g class="f" style="animation-delay:0.48s"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256"><rect width="256" height="256" rx="60" fill="#242938"/><text x="128" y="146" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#7EE787">LiteLLM</text></svg></g></g>
+<rect class="g" x="68" y="300" width="120" height="14" rx="7" fill="#BC8CFF" opacity=".45" style="animation-delay:0.48s"/>
+</svg>

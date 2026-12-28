@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 320" width="48" height="60">
+<style>.f { animation: up 3.6s ease-in-out infinite; } .g { animation: dim 3.6s ease-in-out infinite; transform-origin: 128px 300px; }
+@keyframes up { 15% { transform: translateY(-28px); } 30%, 100% { transform: translateY(0); } }
+@keyframes dim { 0%, 30%, 100% { opacity: .45; transform: scaleX(.7); } 15% { opacity: 1; transform: scaleX(1.25); } }
+@media (prefers-reduced-motion: reduce) { .f, .g { animation: none; } }</style>
+<g transform="translate(0 32)"><g class="f" style="animation-delay:0.96s"><svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+    
+        <g transform="translate(0, 0)">
+          <svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="256" height="256" rx="60" fill="#242938"/>
+<path d="M124.228 229L90.623 208.89V90.31L40 120.459L40.123 75.545L124.228 26V229ZM131.784 26V229L165.393 208.89V151.781L190.763 166.895L190.612 127.833L165.393 112.988V90.31L216 120.459L215.878 75.545L131.784 26Z" fill="#FF6F00"/>
+</svg>
+
+        </g>
+        
+  </svg></g></g>
+<rect class="g" x="68" y="300" width="120" height="14" rx="7" fill="#BC8CFF" opacity=".45" style="animation-delay:0.96s"/>
+</svg>
